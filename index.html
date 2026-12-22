@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Moved</title></head>
+<body><p>This page has moved.</p>
+<script>
+const saved = localStorage.getItem("dl-interview-v1");
+const bytes = new TextEncoder().encode(saved ?? "");
+location.replace("https://dl-interview.khoai2542005.workers.dev/" + (saved ? "#progress=" + btoa(Array.from(bytes, (byte) => String.fromCharCode(byte)).join("")) : ""));
+</script></body></html>
